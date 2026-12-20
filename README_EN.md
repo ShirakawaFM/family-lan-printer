@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-en.svg" alt="Family LAN Print: scan with WeChat, print text, photos and files" width="100%" />
+<img src=".github/media/cover.svg" width="100%" alt="Family LAN Print · Scan / Preview / Print" />
 
-**A dead-simple home print server for Windows. Phones on the same Wi-Fi scan a QR code, enter a shared password, and print text, photos, or files from the phone / WeChat chat history.**
+**Scan with WeChat on your home Wi-Fi, preview the pages on your phone and send them to your Windows printer.**
+
+[Preview](#preview)　 · 　[Quick start](#quick-start)　 · 　[Features](#features)
 
 English · [简体中文](README.md)
 
@@ -559,3 +561,5 @@ Issues and pull requests are welcome. Please keep the project single-file, avoid
 ## Disclaimer
 
 This is a personal home tool, not a supported commercial product. Use it at your own risk. The author is not responsible for failed prints, wasted paper, driver issues, network exposure, or data loss.
+
+<img src=".github/media/signature.svg" width="100%" alt="ShirakawaFM" />

@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="家庭内网打印：微信扫码，打印文字、照片和文件" width="100%" />
+<img src=".github/media/cover.svg" width="100%" alt="Family LAN Print · Scan / Preview / Print" />
 
-**让爸妈和孩子也会用的家庭打印工具。手机连上同一个 WiFi，微信扫码，输入密码，打字、选照片，或从手机/微信聊天记录里选文件，预览后一键打印。**
+**手机连上家里的 Wi-Fi，微信扫码选文件。在手机上看好版式，再交给 Windows 电脑打印。**
+
+[下载哪个版本](#下载哪个版本)　 · 　[三步跑起来](#三步跑起来)　 · 　[页面预览](#页面预览)
 
 简体中文 · [English](README_EN.md)
 
@@ -997,6 +999,6 @@ Copyright (c) 2026 ShirakawaFM
 
 如果这个项目帮到了你，点个 ⭐ 就是最大的支持。
 
-<img src="assets/footer.svg" alt="ShirakawaFM / 白川方明" width="100%" />
+<img src=".github/media/signature.svg" width="100%" alt="ShirakawaFM" />
 
 </div>
